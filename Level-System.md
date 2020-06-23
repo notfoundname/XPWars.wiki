@@ -6,3 +6,5 @@
 6. You can test it using /bw xpwars open <shop file name> [player]
 7. Find all bugs and fix em xd
 8. Enjoy
+
+[Youtube video](https://youtu.be/LX9QqqLdMMM)
