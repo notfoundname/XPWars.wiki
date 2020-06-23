@@ -1,16 +1,16 @@
 Available placeholders:
 
 # For specific arena
-* **%xpwars_ARENANAME_ingame%** How many players are in arena called ARENANAME
-* **%xpwars_ARENANAME_inlobby%** How many players are in lobby of arena ARENANAME
-* **%xpwars_ARENANAME_inall%** How many players are connected to arena ARENANAME
-* **%xpwars_ARENANAME_gameworld%** Name of game world of arena ARENANAME
-* **%xpwars_ARENANAME_lobbyworld%** Name of lobby world of arena ARENANAME
-* **%xpwars_ARENANAME_state%** Current state of arena ARENANAME (output can be changed in config.yml)
-* **%xpwars_ARENANAME_mxpl%** Maximum players for arena ARENANAME
-* **%xpwars_ARENANAME_mnpl%** Minimum players to start countdown for arena ARENANAME
-* **%xpwars_ARENANAME_tl%** Time left on arena ARENANAME
-* **%xpwars_ARENANAME_tp%** Time passed on arena ARENANAME
+* **%xpwars_ARENANAME_ingame%** *How many players are in arena called ARENANAME*
+* **%xpwars_ARENANAME_inlobby%** *How many players are in lobby of arena ARENANAME*
+* **%xpwars_ARENANAME_inall%** *How many players are connected to arena ARENANAME*
+* **%xpwars_ARENANAME_gameworld%** *Name of game world of arena ARENANAME*
+* **%xpwars_ARENANAME_lobbyworld%** *Name of lobby world of arena ARENANAME
+* **%xpwars_ARENANAME_state%** *Current state of arena ARENANAME (output can be changed in config.yml)*
+* **%xpwars_ARENANAME_mxpl%** *Maximum players for arena ARENANAME*
+* **%xpwars_ARENANAME_mnpl%** *Minimum players to start countdown for arena ARENANAME*
+* **%xpwars_ARENANAME_tl%** *Time left on arena ARENANAME*
+* **%xpwars_ARENANAME_tp%** *Time passed on arena ARENANAME*
 
 # For current arena
 * **%xpwars_tl%**
