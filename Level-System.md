@@ -7,4 +7,4 @@
 7. Find all bugs and fix em xd
 8. Enjoy
 
-[Youtube video](https://youtu.be/LX9QqqLdMMM)
+[Showcase (kinda outdated)](https://youtu.be/LX9QqqLdMMM)
