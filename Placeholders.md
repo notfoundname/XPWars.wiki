@@ -1,5 +1,4 @@
-**DON'T FORGET TO ENABLE `features.placeholder-api` (TRUE) AND /bw xpwars reload OR /bw reload!`
-Available placeholders:
+**DON'T FORGET TO ENABLE `features.placeholder-api` (TRUE) AND /bw xpwars reload OR /bw reload!`**
 
 # For specific arena
 * **%xpwars_ARENANAME_ingame%** *How many players are in arena called ARENANAME*
