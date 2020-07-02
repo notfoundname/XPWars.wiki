@@ -1,3 +1,4 @@
+**DON'T FORGET TO ENABLE `features.placeholder-api` (TRUE) AND /bw xpwars reload OR /bw reload!`
 Available placeholders:
 
 # For specific arena
