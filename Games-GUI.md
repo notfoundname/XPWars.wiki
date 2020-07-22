@@ -12,5 +12,8 @@ categories:
     stack: BLACK_CONCRETE;1;&rDoubles #Category item
     skip: 0 #How many slots will it skip 
 ```
+
+Update 1.3 brings new command: `/bw connect `category name` - it will join you to one of games defined in category with highest players, you don't need to set `games-gui.enable-categories: true`
+
 * [more info about skip](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-skip)
 * [more info about stack](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-stack)
