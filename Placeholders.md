@@ -1,14 +1,14 @@
-**It will be enabled by default if you have PlaceholderAPI installed.**
+NOTE: SBW 0.2.15 adds new placeholders that were in XPWars. Crossed out placeholders means they were removed in XPWars 1.6
 
 # For specific arena
 * **%xpwars_ARENANAME_ingame%** *How many players are in arena called ARENANAME*
 * **%xpwars_ARENANAME_inlobby%** *How many players are in lobby of arena ARENANAME*
-* **%xpwars_ARENANAME_inall%** *How many players are connected to arena ARENANAME*
-* **%xpwars_ARENANAME_gameworld%** *Name of game world of arena ARENANAME*
+* ~~**%xpwars_ARENANAME_inall%** *How many players are connected to arena ARENANAME*~~
+* ~~**%xpwars_ARENANAME_gameworld%** *Name of game world of arena ARENANAME*~~
 * **%xpwars_ARENANAME_lobbyworld%** *Name of lobby world of arena ARENANAME*
 * **%xpwars_ARENANAME_state%** *Current state of arena ARENANAME (output can be changed in config.yml)*
-* **%xpwars_ARENANAME_mxpl%** *Maximum players for arena ARENANAME*
-* **%xpwars_ARENANAME_mnpl%** *Minimum players to start countdown for arena ARENANAME*
+* ~~**%xpwars_ARENANAME_mxpl%** *Maximum players for arena ARENANAME*~~
+* ~~**%xpwars_ARENANAME_mnpl%** *Minimum players to start countdown for arena ARENANAME*~~
 * **%xpwars_ARENANAME_tl%** *Time left on arena ARENANAME*
 * **%xpwars_ARENANAME_tp%** *Time passed on arena ARENANAME*
 
@@ -18,7 +18,7 @@
 * **%xpwars_color%**
 * **%xpwars_state%**
 
-# Other player stats
+# Other player stats (completely removed in XPWars 1.6)
 * **%xpwars_PLAYER_stats_kills%**
 * **%xpwars_PLAYER_stats_deaths%**
 * **%xpwars_PLAYER_stats_destroyed_beds%**
